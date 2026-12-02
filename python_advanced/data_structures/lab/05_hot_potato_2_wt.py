@@ -1,4 +1,5 @@
 # worthy_task :)
+
 # solution with lists
 # input
 names_list = input().split()

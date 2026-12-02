@@ -16,11 +16,11 @@ while True:
     command = input()
     if command == "END":
         print(len(vip_guests_set) + len(regular_guests_set))
-        sorted_set = sorted(vip_guests_set)
-        for res_num in sorted_set:
+        sorted_list = sorted(vip_guests_set)
+        for res_num in sorted_list:
             print(res_num)
-        sorted_set = sorted(regular_guests_set)
-        for res_num in sorted_set:
+        sorted_list = sorted(regular_guests_set)
+        for res_num in sorted_list:
             print(res_num)
         break
     if command[0].isdecimal():

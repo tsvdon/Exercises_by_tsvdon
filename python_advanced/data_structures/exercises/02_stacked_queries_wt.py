@@ -1,4 +1,5 @@
 # worthy_task :)
+
 # input
 n = int(input())
 

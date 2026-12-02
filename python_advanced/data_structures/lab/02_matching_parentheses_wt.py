@@ -1,4 +1,5 @@
 # worthy_task :)
+
 # input
 text = input()
 
