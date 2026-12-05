@@ -1,6 +1,6 @@
 # worthy_task :)
 
-# this was practically copy/pasted from AI without complete understanding
+# this was practically copy/pasted from AI
 
 from collections import deque
 

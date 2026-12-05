@@ -1,3 +1,5 @@
+# worthy_task :)
+
 from collections import deque
 
 # Read the two sequences
