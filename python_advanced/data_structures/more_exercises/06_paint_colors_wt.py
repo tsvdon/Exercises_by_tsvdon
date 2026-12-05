@@ -1,5 +1,7 @@
 # worthy_task :)
 
+# this does not work, moved directly to AI after first failure
+
 from collections import deque
 
 # input
