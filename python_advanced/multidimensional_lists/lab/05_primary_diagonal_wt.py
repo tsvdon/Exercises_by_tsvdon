@@ -5,7 +5,6 @@ n = int(input())
 
 # logic
 diagonal_sum = 0
-i = 0
 
 for i in range(n):
     row_list = input().split()
