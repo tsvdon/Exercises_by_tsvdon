@@ -1,3 +1,7 @@
+# worthy_task
+
+# 1 test case corrected and overall improved with AI
+
 # constants
 GRID_SIZE = 5
 DIRECTIONS = {
